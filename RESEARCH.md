@@ -1,46 +1,51 @@
-🔬 P8RA | Research Documentation
+🩸 P8RA | PS4 Media Player Research
 
-Project Overview
+1. Project Overview
 
-This document contains research notes and observations related to the PS4 Media Player and firmware 14.04.
+P8RA is conducting independent security research into the PS4 Media Player, with a focus on firmware 14.04.
 
-Research Areas
+Our goal is to investigate, document, and verify Media Player behavior and potential security vulnerabilities.
 
-1. Media Player Analysis
+2. Original Research
 
-Investigation of the PS4 Media Player’s behavior when processing different media formats.
+This section documents research findings from previously published work that P8RA has permission to reference and incorporate.
 
-Status: Under investigation
+* Target: PS4 Firmware 14.04
+* Research area: Media Player
+* Reported observation: Crash involving an MKV file containing 75 Vorbis audio tracks.
+* Further research: Additional security findings are claimed in the original project and require independent validation.
 
-2. Firmware Compatibility
+3. P8RA Independent Research
 
-Documenting differences in behavior across relevant PS4 firmware versions.
+This section is reserved for discoveries and observations made by the P8RA team.
 
-Status: In progress
-
-3. Security Analysis
-
-Recording potential security issues, observations, and validation results.
-
-Status: Ongoing
-
-Findings Log
+Research Log
 
 Finding	Evidence	Status
-Initial Media Player behavior	Documentation pending	Under investigation
-Firmware-specific differences	Documentation pending	Pending
+Initial investigation	Documentation pending	In progress
+Media Player behavior	Documentation pending	Under investigation
+Firmware compatibility	Documentation pending	Pending
 
-Research Standards
+4. Verification
 
-* Record the firmware version used.
-* Include dates and relevant test conditions.
-* Keep observations separate from assumptions.
-* Only label findings confirmed when reproducible.
-* Respect responsible disclosure practices.
+All research findings must be categorized accurately:
 
-Updates
+* Confirmed: Independently reproduced.
+* Under investigation: Currently being examined.
+* Reported: Claimed by an external source.
+* Pending: Awaiting validation.
 
-New findings will be documented here as research progresses.
+5. Research Standards
+
+* Record firmware versions.
+* Document test conditions.
+* Keep evidence with relevant findings.
+* Distinguish original research from P8RA discoveries.
+* Avoid presenting unverified claims as confirmed results.
+
+6. Updates
+
+New findings and research progress will be documented here.
 
 ⸻
 
