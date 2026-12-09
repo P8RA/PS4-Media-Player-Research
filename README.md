@@ -1,3 +1,4 @@
+![P8RA PS4 Research Banner](IMG_5788.jpeg)
 🩸 P8RA | PS4 Media Player Research
 
 Independent security research • PS4 Firmware 14.04
